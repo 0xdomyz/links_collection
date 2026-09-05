@@ -41,6 +41,11 @@ reference:
 
 https://support.atlassian.com/bitbucket-cloud/docs/dvcs-workflows-for-bitbucket/
 
+1. Update/create files
+2. Add changes to repository history
+3. Commit changes to local repository
+4. Push changes to Bitbucket
+
 Do changes:
 
 - Get a local up to date copy with entire history of the project.
