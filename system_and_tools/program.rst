@@ -209,6 +209,21 @@ teradata via sqlalchemy::
 
     pip install teradatasqlalchemy
 
+teradata setup::
+
+    # check status
+    pdestate -a
+
+    # inside td vm
+    bteq
+    .logon 127.0.0.1/dbc
+    dbc
+
+    # make test db
+    CREATE DATABASE db1 FROM DBC AS PERM = 100000000;
+
+`vantage express <https://docs.teradata.com/r/Teradata-VantageTM-Express-Installation-and-Configuration-Guide/Installing-Vantage-Express/Start-Vantage-Express>`_
+
 Docos
 -----------
 
