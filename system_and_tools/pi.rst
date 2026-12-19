@@ -144,7 +144,10 @@ python packages
 
     sudo apt update
     sudo apt install python3 python3-pip python3-venv \
-    python3-dev libpq-dev build-essential \
+    python3-dev libpq-dev build-essential
+
+.. code-block:: console
+    # for reference only
     libssl-dev libffi-dev
 
 packages only::
